@@ -1,0 +1,29 @@
+animations {
+    enabled = yes
+    bezier = expressive, 0.16, 1, 0.3, 1
+    bezier = launch, 0.05, 0.9, 0.1, 1.08
+    bezier = close, 0.34, -0.02, 0.58, 1
+    bezier = glide, 0.2, 0.8, 0.2, 1
+    bezier = linear, 1, 1, 1, 1
+
+    animation = windows, 1, 5, expressive, popin 82%
+    animation = windowsIn, 1, 5, launch, popin 76%
+    animation = windowsOut, 1, 4, close, popin 88%
+    animation = windowsMove, 1, 4, glide, slide
+
+    animation = layers, 1, 5, expressive, popin 84%
+    animation = layersIn, 1, 5, launch, popin 78%
+    animation = layersOut, 1, 4, close, popin 90%
+
+    animation = fade, 1, 6, expressive
+    animation = fadeIn, 1, 5, launch
+    animation = fadeOut, 1, 4, close
+    animation = fadeSwitch, 1, 5, expressive
+    animation = fadeShadow, 1, 5, expressive
+    animation = fadeDim, 1, 5, expressive
+
+    animation = workspaces, 1, 5, glide, slidefade 18%
+    animation = specialWorkspace, 1, 5, expressive, slidevert
+    animation = border, 1, 1, linear
+    animation = borderangle, 1, 28, linear, once
+}

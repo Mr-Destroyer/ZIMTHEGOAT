@@ -1,0 +1,52 @@
+$HOME/.config/hypr/themes/theme.conf|> $HOME/.config/hypr/themes/colors.conf
+
+$GTK_THEME = ZIMTHEGOAT
+$ICON_THEME = Papirus-Dark
+$COLOR_SCHEME = prefer-dark
+$CURSOR_THEME = Bibata-Modern-Ice
+$CURSOR_SIZE = 24
+$FONT = JetBrainsMono Nerd Font
+
+general {
+    gaps_in = 5
+    gaps_out = 20
+    border_size = 2
+    col.active_border = rgba(00FF23ee) rgba(00ff99ee) 45deg
+    col.inactive_border = rgba(595959aa)
+    layout = master
+}
+
+decoration {
+    rounding = 0
+    active_opacity = 1.0
+    inactive_opacity = 0.9
+    
+    blur {
+        enabled = true
+        size = 8
+        passes = 3
+        vibrancy = 0.1696
+    }
+
+    shadow {
+        enabled = true
+        range = 4
+        render_power = 3
+        color = rgba(1a1a1aee)
+    }
+}
+
+master {
+    new_status = master
+}
+
+misc {
+    force_default_wallpaper = 0
+    disable_hyprland_logo = true
+}
+
+# Centered toggling kitty
+windowrule = float true, match:class ^(floating-kitty)$
+windowrule = size 70% 70%, match:class ^(floating-kitty)$
+windowrule = center true, match:class ^(floating-kitty)$
+windowrule = stayfocused true, match:class ^(floating-kitty)$

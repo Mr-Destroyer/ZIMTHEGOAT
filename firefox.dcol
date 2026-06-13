@@ -1,0 +1,7 @@
+${cacheDir}/wallbash/firefox.css
+:root {
+    --bg-color: #<wallbash_pry1>;
+    --fg-color: #<wallbash_txt1>;
+    --accent-color: #<wallbash_1xa5>;
+    --border-color: #<wallbash_1xa4>;
+}

@@ -1,0 +1,9 @@
+$HOME/.config/rofi/theme.rasi
+* {
+    main-bg:            #000000B3;
+    main-fg:            #00FF23E6;
+    main-br:            #00FF23E6;
+    main-ex:            #004F0EE6;
+    select-bg:          #00FF2380;
+    select-fg:          #000000E6;
+}
