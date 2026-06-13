@@ -66,15 +66,4 @@ The theme keeps the entire desktop consistent across the main HyDE components:
 - The wallpaper collection matches the dark neon look and fits the overall theme style.
 - The screenshots show both a minimal desktop and a more detailed tiled workspace layout.
 
-## Screenshots
-
-The screenshots are already included in the `screenshots/` folder.
-
-If you add more later, keep the same pattern:
-
-- `screenshots/your-image.png`
-- `screenshots/another-shot.jpg`
-
-## Short Description
-
-ZIMTHEGOAT is a neon-green HyDE theme for Hyprland with a black background, sharp contrast, and matching configs for the desktop stack.
+## Subscibe to the youtube mfs
